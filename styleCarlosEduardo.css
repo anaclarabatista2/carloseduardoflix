@@ -1,0 +1,76 @@
+body {
+    color: #e8f4ff;
+    background: #000a1a; /* azul marinho profundo */
+    margin: 0;
+    font-family: "Chakra Petch", sans-serif;
+    margin-bottom: 100px;
+}
+
+header {
+    border-bottom: solid 2px #ffd36b; /* dourado suave */
+    padding: 25px;
+    font-size: 36px;
+    color: #ffd36b;
+    text-align: center;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-shadow: 0 0 10px #ffdf91;
+}
+
+.chamada {
+    background: linear-gradient(135deg, #002650, #004a9f, #007bff);
+    padding: 90px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    box-shadow: 0 0 25px #003366;
+}
+
+.chamada-texto {
+    margin-right: 5%;
+}
+
+h1 {
+    font-size: 45px;
+    color: #d6eaff;
+    text-shadow: 0 0 12px #73b6ff;
+}
+
+p {
+    font-size: 22px;
+    color: #a8cbff;
+}
+
+.categoria {
+    padding: 0 20px;
+    margin-top: 60px;
+}
+
+.categoria h2 {
+    color: #ffd36b;
+    margin-bottom: 20px;
+    font-size: 28px;
+    text-shadow: 0 0 10px #ffdf91;
+}
+
+.categoria-videos {
+    display: flex;
+    overflow-x: auto;
+    gap: 12px;
+}
+
+.categoria-videos img {
+    opacity: 0.65;
+    height: 210px;
+    border-radius: 12px;
+    transition: all 0.4s ease;
+    box-shadow: 0 0 10px #001a33;
+}
+
+.categoria-videos img:hover {
+    opacity: 1.0;
+    border: 3px solid #ffd36b;
+    transform: scale(1.08);
+    box-shadow: 0 0 20px #ffd36b;
+}
